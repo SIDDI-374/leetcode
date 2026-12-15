@@ -16,13 +16,8 @@ class Solution:
             total = digit_a + digit_b + carry     
             carry = total// 2
             result.append(total % 2)
-
+ 
         if carry:
             result.append(carry)
 
         return ''.join(str(digit) for digit in result[::-1])
-           
-
-    
-        
-        
