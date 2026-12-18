@@ -11,3 +11,5 @@ class Solution:
             vals.append(curr.val)
             curr = curr.next
         return vals == vals[::-1]
+
+       
